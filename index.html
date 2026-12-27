@@ -1417,7 +1417,8 @@ section[id]{scroll-margin-top:132px}
 .bundle-line{margin:6px auto 0!important;padding:6px 12px!important;font-size:12.5px!important}
 
 /* ===== إظهار الأقسام المخفية بشكل مضغوط ===== */
-#inside img ~ img{display:none!important}
+#inside .shots figure ~ figure{display:none!important}
+#inside .shots{grid-template-columns:1fr!important}
 #inside .inside-grid{display:grid;grid-template-columns:1fr;gap:10px}
 @media(min-width:760px){#inside .inside-grid{grid-template-columns:1fr 1fr}}
 #insideToggle{display:none!important}
@@ -2023,6 +2024,7 @@ section[id]{scroll-margin-top:132px}
           <h3>أنشطة ومراجعة</h3>
           <p>في العربي: فهرس الحروف وصفحة اسم الطفل. وفي الإنجليزي: مراجعة A–M وN–Z، وصفحة الحروف المتحركة A E I O U.</p>
         </div>
+        <div id="insideMore" hidden>
         <div class="inside-card reveal">
           <span class="inside-num">5</span>
           <h3>شهادة إتمام</h3>
@@ -2033,7 +2035,12 @@ section[id]{scroll-margin-top:132px}
           <h3>اطبعه كل مرة</h3>
           <p>مقاس A4 بهوامش آمنة، تطبعه لأخوه الصغير بعدين من غير ما تشتري تاني.</p>
         </div>
+        </div>
       </div>
+      <button class="fd-toggle" id="insideMoreToggle" type="button" aria-expanded="false" aria-controls="insideMore" style="margin:12px 0 0">
+        <span class="fd-toggle-t">شوف باقي الصفحات (٢)</span>
+        <svg class="fd-chev" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+      </button>
 
       <div class="shots-wrap reveal">
         <h3 class="shots-title">من جوه الكتب الجديدة</h3>

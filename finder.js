@@ -260,6 +260,7 @@
   function initFinderToggle() {
     wireToggle('fdToggle', 'fdBody');
     wireToggle('faqToggle', 'faqBody');
+    wireToggle('insideMoreToggle', 'insideMore');
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initFinderToggle);
   else initFinderToggle();
