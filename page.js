@@ -502,8 +502,9 @@ export default function startPage() {
   var insideSec = document.getElementById('inside');
   var insideToggle = document.getElementById('insideToggle');
   if (insideSec && insideToggle) {
-    insideSec.classList.add('acc-closed');
-    insideToggle.setAttribute('aria-expanded', 'false');
+    /* القسم مفتوح افتراضيًا — الكروت ظاهرة للزائر */
+    insideSec.classList.remove('acc-closed');
+    insideToggle.setAttribute('aria-expanded', 'true');
     insideToggle.addEventListener('click', function () {
       var closed = insideSec.classList.toggle('acc-closed');
       insideToggle.setAttribute('aria-expanded', closed ? 'false' : 'true');
