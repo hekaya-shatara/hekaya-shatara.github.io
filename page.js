@@ -745,6 +745,16 @@ export default function startPage() {
       onChange: function (fn) { pickSubs.push(fn); try { fn(); } catch (err) {} }
     };
     if (window.hekayaSyncCart) window.hekayaPick.onChange(window.hekayaSyncCart);
+
+    /* ---------- باقة الـ١٢ كتاب: ضغطة واحدة = الـ١٢ كلهم في السلة ---------- */
+    var BUNDLE_KEYS = ['letters-ar-60','animals-ar','numbers-ar','colors-ar','shapes-ar','fruits-ar','veg-ar','math-ar','activities-ar','letters-en','animals-en','numbers-en'];
+    var bundleBtn = document.getElementById('bundleAdd');
+    if (bundleBtn) bundleBtn.addEventListener('click', function () {
+      BUNDLE_KEYS.forEach(function (k) { try { window.hekayaPick.add(k); } catch (e) {} });
+      if (window.hekayaSetTab) window.hekayaSetTab('order');
+      var target = document.getElementById('order');
+      if (target && target.scrollIntoView) setTimeout(function () { target.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, 60);
+    });
     pickBoxes.forEach(function (b) {
       b.addEventListener('change', function () {
         pickRender();
