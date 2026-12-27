@@ -214,10 +214,10 @@ input,textarea,select,.field input,.order-form input,.order-form textarea{border
 .tab-n{font-size:13px;opacity:.85}
 .tab.is-on .tab-n{color:var(--gold)}
 /* تبويب واحد ظاهر */
-body.tab-books #order,body.tab-books #done,body.tab-books #pick,body.tab-books #buy,body.tab-books #inside,body.tab-books #sample,body.tab-books #faq,body.tab-books .cta-band,body.tab-books #how{display:none!important}
+body.tab-books #order,body.tab-books #done,body.tab-books #pick,body.tab-books #buy,body.tab-books .cta-band,body.tab-books #how{display:none!important}
 body.tab-order .hero,body.tab-order .strip,body.tab-order #books,body.tab-order #done,body.tab-order #pick,body.tab-order #buy,body.tab-order #inside,body.tab-order #sample,body.tab-order #faq,body.tab-order #finder,body.tab-order .cta-band{display:none!important}
 body.tab-done .hero,body.tab-done .strip,body.tab-done #books,body.tab-done #order,body.tab-done #how,body.tab-done #pick,body.tab-done #buy,body.tab-done #inside,body.tab-done #sample,body.tab-done #faq,body.tab-done #finder,body.tab-done .cta-band{display:none!important}
-#pick,#buy,#inside,#sample,#faq,.cta-band{display:none!important}
+#pick,#buy,.cta-band{display:none!important}
 body.tab-done #done{display:block!important}
 /* هيرو وكروت أقصر */
 .hero{padding:14px 0 18px}
@@ -1415,6 +1415,14 @@ section[id]{scroll-margin-top:132px}
 .mini-head{padding:2px 0 6px!important;margin-bottom:6px!important}
 .deliv-line,.trust-line-thin{font-size:11px!important;line-height:1.5!important}
 .bundle-line{margin:6px auto 0!important;padding:6px 12px!important;font-size:12.5px!important}
+
+/* ===== إظهار الأقسام المخفية بشكل مضغوط ===== */
+#inside img ~ img{display:none!important}
+#inside .inside-grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:760px){#inside .inside-grid{grid-template-columns:1fr 1fr}}
+#insideToggle{display:none!important}
+#sample{padding:18px 0 10px!important}
+#faq .fd-toggle{font-size:17px}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "name": "كتاب الحروف العربي — تلوين وكتابة (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الحروف الإنجليزي — تلوين وتتبّع (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الحيوانات الإنجليزي — من A لـZ (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الأرقام الإنجليزي — Numbers 0 to 20 (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الأرقام والتتبع — أرقام 0 لـ20 (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الألوان — 12 لون (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الأشكال — 12 شكل (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الفواكه — 27 فاكهة (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الخضروات — 28 خضرة (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الحيوانات العربي — 60 حيوان (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الأنشطة — 150 صفحة (تفاعلي)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "100", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الحساب — جمع وطرح وضرب وقسمة (90 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "65", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}]}</script>
 </head>
@@ -1986,6 +1994,92 @@ section[id]{scroll-margin-top:132px}
       <p class="books-guarantee">ضمان: لو الملف مش فتح معاك، بنبعتهولك تاني أو نرجّعلك فلوسك.</p>
   </section>
 
+  <section id="inside" class="section inside">
+    <div class="wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">إيه اللي جوّه</p>
+        <h2>كل صفحة ليها شغلانة</h2>
+        <p class="section-sub">مش تلوين وخلاص. كل صفحة بتخلّي الطفل يقرأ، يكتب، ويعرف الحرف من شكله.</p>
+      </header>
+      <button class="acc-toggle" id="insideToggle" type="button" aria-expanded="false" aria-controls="insideBody"><span>شوف إيه اللي جوّه الكتاب</span><i class="acc-chev" aria-hidden="true">⌄</i></button>
+      <div class="inside-grid">
+        <div class="inside-card reveal">
+          <span class="inside-num">1</span>
+          <h3>الحرف بأشكاله</h3>
+          <p>في النسخة العربية: الحرف في أول الكلمة وآخرها — عشان الطفل يعرف إن الحرف بيتغيّر شكله.</p>
+        </div>
+        <div class="inside-card reveal">
+          <span class="inside-num">2</span>
+          <h3>كلمتين لكل حرف</h3>
+          <p>كلمتين بيبدأوا بالحرف، والحرف نفسه مميّز بخلفية رمادية على شكل الحرف.</p>
+        </div>
+        <div class="inside-card reveal">
+          <span class="inside-num">3</span>
+          <h3>سطر تتبع</h3>
+          <p>الطفل يكتب الحرف فوق الخط المنقّط، ويتدرّب على مسكة القلم. وفي كتب الحروف صفحة تتبّع كاملة لكل حرف.</p>
+        </div>
+        <div class="inside-card reveal">
+          <span class="inside-num">4</span>
+          <h3>أنشطة ومراجعة</h3>
+          <p>في العربي: فهرس الحروف وصفحة اسم الطفل. وفي الإنجليزي: مراجعة A–M وN–Z، وصفحة الحروف المتحركة A E I O U.</p>
+        </div>
+        <div class="inside-card reveal">
+          <span class="inside-num">5</span>
+          <h3>شهادة إتمام</h3>
+          <p>في آخر كل كتاب شهادة باسم الطفل، تتعلّق على الحيطة وتفرّحه.</p>
+        </div>
+        <div class="inside-card reveal">
+          <span class="inside-num">6</span>
+          <h3>اطبعه كل مرة</h3>
+          <p>مقاس A4 بهوامش آمنة، تطبعه لأخوه الصغير بعدين من غير ما تشتري تاني.</p>
+        </div>
+      </div>
+
+      <div class="shots-wrap reveal">
+        <h3 class="shots-title">من جوه الكتب الجديدة</h3>
+        <p class="shots-sub">صور حقيقية من صفحات النسخة الإنجليزية.</p>
+        <div class="shots">
+          <figure class="shot">
+            <img src="covers/547ef8783b.webp" alt="صفحة الحرف A من كتاب الحروف الإنجليزي: الحيوان والكلمة وخانات الحرف" loading="lazy" width="440" height="681">
+            <figcaption>صفحة الحرف: الحيوان والكلمة، وخانات الحرف الكبير والصغير</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="covers/2a9a10175b.webp" alt="صفحة تتبّع الحرف A بخط منقّط" loading="lazy" width="440" height="728">
+            <figcaption>صفحة التتبّع: الحرف منقّط على سطر واحد لكل الحروف</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="covers/a54b1a9e63.webp" alt="صفحة حيوان النملة من كتاب الحيوانات الإنجليزي مع صورة ملوّنة كدليل ألوان" loading="lazy" width="440" height="762">
+            <figcaption>صفحة الحيوان: رسمة كبيرة وصورة ملوّنة كدليل ألوان</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="covers/af2a8a0976.webp" alt="شهادة إتمام في آخر كتاب الحيوانات الإنجليزي" loading="lazy" width="440" height="674">
+            <figcaption>شهادة إتمام في آخر كل كتاب</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sample" class="section sample">
+    <div class="wrap sample-grid">
+      <div class="sample-copy reveal">
+        <p class="eyebrow">قبل ما تشتري</p>
+        <h2>خد 5 بطاقات مجانًا</h2>
+        <p>
+          عيّنة حقيقية من نفس الشغل: خمس بطاقات حرف وحيوان (أ · ب · ت · ث · ج) من النسخة العربية، جاهزة للطباعة.
+          اطبعها، شوف الخط والوضوح، وبعدين قرّر.
+        </p>
+        <p class="sample-cta"><a class="btn btn-primary" id="sampleGo"
+             href="hekaya-sample.pdf">حمّل العيّنة مجانًا</a></p>
+        <p class="sample-note">العيّنة تتنزّل على طول — خمس بطاقات حروف جاهزة للطباعة. مجانًا تمامًا، ومن غير أي دفع.</p>
+      </div>
+      <div class="sample-art reveal" aria-hidden="true">
+        <img src="covers/a53e8985ed.webp" alt="" width="442" height="596" class="sample-img sample-img--a">
+        <img src="covers/9324db6a4e.webp" alt="" width="442" height="596" class="sample-img sample-img--b">
+      </div>
+    </div>
+  </section>
+
   <section id="finder" class="section finder">
     <div class="wrap">
       <div class="fd-card" id="fdCard">
@@ -2035,6 +2129,95 @@ section[id]{scroll-margin-top:132px}
         <p class="fd-skip">عارف إنت عايز إيه؟ <a href="#books">روح للكتب كلها</a></p>
       </div>
     </div>
+  </section>
+
+  <section id="faq" class="section faq">
+    <div class="wrap faq-wrap">
+      <header class="section-head reveal">
+        <p class="eyebrow">أسئلة</p>
+        <h2>اللي الأمهات بتسأل عنه</h2>
+      </header>
+
+      <button class="fd-toggle" id="faqToggle" type="button" aria-expanded="false" aria-controls="faqBody" style="margin:6px 0 12px">
+        <span class="fd-toggle-t">افتح الأسئلة</span>
+        <svg class="fd-chev" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div id="faqBody" hidden><div class="accordion reveal">
+        <div class="acc-item">
+          <button class="acc-head" type="button" aria-expanded="false">
+            <span>الكتب ورق ولا ملفات؟</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-inner">
+            <p>ملفات PDF بجودة طباعة على ورق A4. تطبعها في البيت على أي طابعة عادية، أو عند أي مكتبة قريبة منك. الـ12 كتاب كلهم بيوصلوك نسختين: نسخة ألوان تفتحها على الموبايل أو التابلت، ونسخة أبيض وأسود للطبع. وكتاب الأنشطة تقدر تكتب إجاباته بالكيبورد على التابلت أو بالقلم لو طبعته.</p>
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head" type="button" aria-expanded="false">
+            <span>الكتب عربي ولا إنجليزي؟</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-inner">
+            <p>الاتنين موجودين. العربي: الحروف (28 حرف)، والأرقام من 0 لـ20، والألوان (12 لون)، والأشكال (12 شكل)، والفواكه (27)، والخضروات (28)، والحيوانات (60)، وكتاب الأنشطة (150 صفحة)، وكتاب الحساب. الإنجليزي: كتاب حروف 80 صفحة (26 حرف من A لـZ) وكتاب حيوانات 60 حيوان في 80 صفحة، والحرف والكلمة إنجليزي والاسم العربي مكتوب صغير جنبه. كل كتاب بـ<span data-price="single">60</span> جنيه (كتاب الحساب بـ<span data-price="math">65</span>، وكتاب الأنشطة بـ<span data-price="act">100</span>)، والكتابين مع بعض عليهم خصم <strong>18%</strong>.</p>
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head" type="button" aria-expanded="false">
+            <span>أطبعها إزاي أحسن نتيجة؟</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-inner">
+            <p>ورق A4 أبيض، واختار «أبيض وأسود» و«Actual size» أو 100٪ في إعدادات الطباعة. ورق 80 جرام كويس، و120 جرام أحسن لو هتلوّن بألوان مية.</p>
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head" type="button" aria-expanded="false">
+            <span>ينفع أطبع أكتر من مرة؟</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-inner">
+            <p>أيوه. الملف بيفضل معاك، تطبعه لكل ولادك وللمرة اللي بعدها زي ما تحب. ومعه نسخة ديجيتال أخف تفتحها على التابلت أو الموبايل.</p>
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head" type="button" aria-expanded="false">
+            <span>إزاي أدفع؟</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-inner">
+            <p>إنستاباي أو فودافون كاش، بالجنيه المصري. بيانات الدفع بتظهرلك بضغطة في قسم التحويل.</p>
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head" type="button" aria-expanded="false">
+            <span>الملف بيوصل إمتى؟</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-inner">
+            <p>هنبعتلك الملف على الإيميل اللي في الفورم، في خلال ساعة من مراجعة التحويل.</p>
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head" type="button" aria-expanded="false">
+            <span>الكتب مناسبة لمين؟</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-inner">
+            <p>من 3 لـ7 سنين: من أول ما يمسك القلم، لحد ما يعرف الحروف ويكتبها. الصفحات بسيطة وواضحة، ومفيش زحمة تفاصيل. وكتاب الحساب لوحده من 6 لـ8 سنين، لأنه جمع وطرح وضرب وقسمة.</p>
+          </div></div>
+        </div>
+        <div class="acc-item">
+          <button class="acc-head" type="button" aria-expanded="false">
+            <span>لو الملف مش فاتح أو فيه مشكلة؟</span>
+            <span class="acc-icon" aria-hidden="true"></span>
+          </button>
+          <div class="acc-panel"><div class="acc-inner">
+            <p>كلّمنا على واتساب وهنبعتلك الملف تاني على الإيميل. إحنا موجودين على نفس الرقم.</p>
+          </div></div>
+        </div>
+      </div>
+    </div>
+      </div>
   </section>
 
 
@@ -2284,91 +2467,7 @@ section[id]{scroll-margin-top:132px}
       </section>
 
   <!-- ================= INSIDE ================= -->
-  <section id="inside" class="section inside">
-    <div class="wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">إيه اللي جوّه</p>
-        <h2>كل صفحة ليها شغلانة</h2>
-        <p class="section-sub">مش تلوين وخلاص. كل صفحة بتخلّي الطفل يقرأ، يكتب، ويعرف الحرف من شكله.</p>
-      </header>
-      <button class="acc-toggle" id="insideToggle" type="button" aria-expanded="false" aria-controls="insideBody"><span>شوف إيه اللي جوّه الكتاب</span><i class="acc-chev" aria-hidden="true">⌄</i></button>
-      <div class="inside-grid">
-        <div class="inside-card reveal">
-          <span class="inside-num">1</span>
-          <h3>الحرف بأشكاله</h3>
-          <p>في النسخة العربية: الحرف في أول الكلمة وآخرها — عشان الطفل يعرف إن الحرف بيتغيّر شكله.</p>
-        </div>
-        <div class="inside-card reveal">
-          <span class="inside-num">2</span>
-          <h3>كلمتين لكل حرف</h3>
-          <p>كلمتين بيبدأوا بالحرف، والحرف نفسه مميّز بخلفية رمادية على شكل الحرف.</p>
-        </div>
-        <div class="inside-card reveal">
-          <span class="inside-num">3</span>
-          <h3>سطر تتبع</h3>
-          <p>الطفل يكتب الحرف فوق الخط المنقّط، ويتدرّب على مسكة القلم. وفي كتب الحروف صفحة تتبّع كاملة لكل حرف.</p>
-        </div>
-        <div class="inside-card reveal">
-          <span class="inside-num">4</span>
-          <h3>أنشطة ومراجعة</h3>
-          <p>في العربي: فهرس الحروف وصفحة اسم الطفل. وفي الإنجليزي: مراجعة A–M وN–Z، وصفحة الحروف المتحركة A E I O U.</p>
-        </div>
-        <div class="inside-card reveal">
-          <span class="inside-num">5</span>
-          <h3>شهادة إتمام</h3>
-          <p>في آخر كل كتاب شهادة باسم الطفل، تتعلّق على الحيطة وتفرّحه.</p>
-        </div>
-        <div class="inside-card reveal">
-          <span class="inside-num">6</span>
-          <h3>اطبعه كل مرة</h3>
-          <p>مقاس A4 بهوامش آمنة، تطبعه لأخوه الصغير بعدين من غير ما تشتري تاني.</p>
-        </div>
-      </div>
 
-      <div class="shots-wrap reveal">
-        <h3 class="shots-title">من جوه الكتب الجديدة</h3>
-        <p class="shots-sub">صور حقيقية من صفحات النسخة الإنجليزية.</p>
-        <div class="shots">
-          <figure class="shot">
-            <img src="covers/547ef8783b.webp" alt="صفحة الحرف A من كتاب الحروف الإنجليزي: الحيوان والكلمة وخانات الحرف" loading="lazy" width="440" height="681">
-            <figcaption>صفحة الحرف: الحيوان والكلمة، وخانات الحرف الكبير والصغير</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="covers/2a9a10175b.webp" alt="صفحة تتبّع الحرف A بخط منقّط" loading="lazy" width="440" height="728">
-            <figcaption>صفحة التتبّع: الحرف منقّط على سطر واحد لكل الحروف</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="covers/a54b1a9e63.webp" alt="صفحة حيوان النملة من كتاب الحيوانات الإنجليزي مع صورة ملوّنة كدليل ألوان" loading="lazy" width="440" height="762">
-            <figcaption>صفحة الحيوان: رسمة كبيرة وصورة ملوّنة كدليل ألوان</figcaption>
-          </figure>
-          <figure class="shot">
-            <img src="covers/af2a8a0976.webp" alt="شهادة إتمام في آخر كتاب الحيوانات الإنجليزي" loading="lazy" width="440" height="674">
-            <figcaption>شهادة إتمام في آخر كل كتاب</figcaption>
-          </figure>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="sample" class="section sample">
-    <div class="wrap sample-grid">
-      <div class="sample-copy reveal">
-        <p class="eyebrow">قبل ما تشتري</p>
-        <h2>خد 5 بطاقات مجانًا</h2>
-        <p>
-          عيّنة حقيقية من نفس الشغل: خمس بطاقات حرف وحيوان (أ · ب · ت · ث · ج) من النسخة العربية، جاهزة للطباعة.
-          اطبعها، شوف الخط والوضوح، وبعدين قرّر.
-        </p>
-        <p class="sample-cta"><a class="btn btn-primary" id="sampleGo"
-             href="hekaya-sample.pdf">حمّل العيّنة مجانًا</a></p>
-        <p class="sample-note">العيّنة تتنزّل على طول — خمس بطاقات حروف جاهزة للطباعة. مجانًا تمامًا، ومن غير أي دفع.</p>
-      </div>
-      <div class="sample-art reveal" aria-hidden="true">
-        <img src="covers/a53e8985ed.webp" alt="" width="442" height="596" class="sample-img sample-img--a">
-        <img src="covers/9324db6a4e.webp" alt="" width="442" height="596" class="sample-img sample-img--b">
-      </div>
-    </div>
-  </section>
 
   <!-- ================= HOW ================= -->
   <section id="how" class="section how">
@@ -2404,89 +2503,6 @@ section[id]{scroll-margin-top:132px}
   </section>
 
   <!-- ================= FAQ ================= -->
-  <section id="faq" class="section faq">
-    <div class="wrap faq-wrap">
-      <header class="section-head reveal">
-        <p class="eyebrow">أسئلة</p>
-        <h2>اللي الأمهات بتسأل عنه</h2>
-      </header>
-
-      <div class="accordion reveal">
-        <div class="acc-item">
-          <button class="acc-head" type="button" aria-expanded="false">
-            <span>الكتب ورق ولا ملفات؟</span>
-            <span class="acc-icon" aria-hidden="true"></span>
-          </button>
-          <div class="acc-panel"><div class="acc-inner">
-            <p>ملفات PDF بجودة طباعة على ورق A4. تطبعها في البيت على أي طابعة عادية، أو عند أي مكتبة قريبة منك. الـ12 كتاب كلهم بيوصلوك نسختين: نسخة ألوان تفتحها على الموبايل أو التابلت، ونسخة أبيض وأسود للطبع. وكتاب الأنشطة تقدر تكتب إجاباته بالكيبورد على التابلت أو بالقلم لو طبعته.</p>
-          </div></div>
-        </div>
-        <div class="acc-item">
-          <button class="acc-head" type="button" aria-expanded="false">
-            <span>الكتب عربي ولا إنجليزي؟</span>
-            <span class="acc-icon" aria-hidden="true"></span>
-          </button>
-          <div class="acc-panel"><div class="acc-inner">
-            <p>الاتنين موجودين. العربي: الحروف (28 حرف)، والأرقام من 0 لـ20، والألوان (12 لون)، والأشكال (12 شكل)، والفواكه (27)، والخضروات (28)، والحيوانات (60)، وكتاب الأنشطة (150 صفحة)، وكتاب الحساب. الإنجليزي: كتاب حروف 80 صفحة (26 حرف من A لـZ) وكتاب حيوانات 60 حيوان في 80 صفحة، والحرف والكلمة إنجليزي والاسم العربي مكتوب صغير جنبه. كل كتاب بـ<span data-price="single">60</span> جنيه (كتاب الحساب بـ<span data-price="math">65</span>، وكتاب الأنشطة بـ<span data-price="act">100</span>)، والكتابين مع بعض عليهم خصم <strong>18%</strong>.</p>
-          </div></div>
-        </div>
-        <div class="acc-item">
-          <button class="acc-head" type="button" aria-expanded="false">
-            <span>أطبعها إزاي أحسن نتيجة؟</span>
-            <span class="acc-icon" aria-hidden="true"></span>
-          </button>
-          <div class="acc-panel"><div class="acc-inner">
-            <p>ورق A4 أبيض، واختار «أبيض وأسود» و«Actual size» أو 100٪ في إعدادات الطباعة. ورق 80 جرام كويس، و120 جرام أحسن لو هتلوّن بألوان مية.</p>
-          </div></div>
-        </div>
-        <div class="acc-item">
-          <button class="acc-head" type="button" aria-expanded="false">
-            <span>ينفع أطبع أكتر من مرة؟</span>
-            <span class="acc-icon" aria-hidden="true"></span>
-          </button>
-          <div class="acc-panel"><div class="acc-inner">
-            <p>أيوه. الملف بيفضل معاك، تطبعه لكل ولادك وللمرة اللي بعدها زي ما تحب. ومعه نسخة ديجيتال أخف تفتحها على التابلت أو الموبايل.</p>
-          </div></div>
-        </div>
-        <div class="acc-item">
-          <button class="acc-head" type="button" aria-expanded="false">
-            <span>إزاي أدفع؟</span>
-            <span class="acc-icon" aria-hidden="true"></span>
-          </button>
-          <div class="acc-panel"><div class="acc-inner">
-            <p>إنستاباي أو فودافون كاش، بالجنيه المصري. بيانات الدفع بتظهرلك بضغطة في قسم التحويل.</p>
-          </div></div>
-        </div>
-        <div class="acc-item">
-          <button class="acc-head" type="button" aria-expanded="false">
-            <span>الملف بيوصل إمتى؟</span>
-            <span class="acc-icon" aria-hidden="true"></span>
-          </button>
-          <div class="acc-panel"><div class="acc-inner">
-            <p>هنبعتلك الملف على الإيميل اللي في الفورم، في خلال ساعة من مراجعة التحويل.</p>
-          </div></div>
-        </div>
-        <div class="acc-item">
-          <button class="acc-head" type="button" aria-expanded="false">
-            <span>الكتب مناسبة لمين؟</span>
-            <span class="acc-icon" aria-hidden="true"></span>
-          </button>
-          <div class="acc-panel"><div class="acc-inner">
-            <p>من 3 لـ7 سنين: من أول ما يمسك القلم، لحد ما يعرف الحروف ويكتبها. الصفحات بسيطة وواضحة، ومفيش زحمة تفاصيل. وكتاب الحساب لوحده من 6 لـ8 سنين، لأنه جمع وطرح وضرب وقسمة.</p>
-          </div></div>
-        </div>
-        <div class="acc-item">
-          <button class="acc-head" type="button" aria-expanded="false">
-            <span>لو الملف مش فاتح أو فيه مشكلة؟</span>
-            <span class="acc-icon" aria-hidden="true"></span>
-          </button>
-          <div class="acc-panel"><div class="acc-inner">
-            <p>كلّمنا على واتساب وهنبعتلك الملف تاني على الإيميل. إحنا موجودين على نفس الرقم.</p>
-          </div></div>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- ================= CTA BAND ================= -->
   <section class="cta-band">

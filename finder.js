@@ -246,9 +246,9 @@
   });
 
   /* ---------- فتح وقفل قسم الأسئلة ---------- */
-  function initFinderToggle() {
-    var t = document.getElementById('fdToggle');
-    var b = document.getElementById('fdBody');
+  function wireToggle(tid, bid) {
+    var t = document.getElementById(tid);
+    var b = document.getElementById(bid);
     if (!t || !b) return;
     t.addEventListener('click', function () {
       var open = t.getAttribute('aria-expanded') === 'true';
@@ -256,6 +256,10 @@
       b.hidden = open;
       if (!open) { b.style.animation = 'none'; void b.offsetWidth; b.style.animation = ''; }
     });
+  }
+  function initFinderToggle() {
+    wireToggle('fdToggle', 'fdBody');
+    wireToggle('faqToggle', 'faqBody');
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initFinderToggle);
   else initFinderToggle();
