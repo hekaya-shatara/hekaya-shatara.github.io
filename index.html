@@ -169,7 +169,7 @@ body.detail-open .cart-bar{display:none!important}
 /* أكورديون الأقسام الطويلة */
 .acc-toggle{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;margin:14px 0 0;padding:13px 18px;background:var(--paper);border:1px solid rgba(24,36,79,.16);border-radius:999px;font-family:var(--body);font-size:14.5px;font-weight:800;color:var(--navy);cursor:pointer}
 .acc-chev{font-style:normal;font-size:16px;transition:transform .2s ease}
-#inside.acc-closed .acc-chev{transform:rotate(180deg)}
+#inside:not(.acc-closed) .acc-chev{transform:rotate(180deg)}
 #inside.acc-closed .wrap > *:not(.section-head):not(.acc-toggle){display:none}
 
 .detail-wa{margin:10px 0 0;text-align:center;font-size:13px;line-height:1.6}
