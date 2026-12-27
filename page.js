@@ -289,7 +289,7 @@ export default function startPage() {
     panel.hidden = true;
     panel.innerHTML =
       (imgs.length ? '<div class="d-imgs">' + imgs.map(function (im) {
-        return '<img src="' + im.src + '" srcset="' + im.src.replace(/\.webp$/, '-sm.webp') + ' 450w, ' + im.src + ' 900w" sizes="148px" alt="' + im.alt + '" loading="lazy" decoding="async" width="148" height="209">';
+        return '<img src="' + im.src + '" srcset="' + im.src.replace(/\.webp$/, '-sm.webp') + ' 450w, ' + im.src + ' 900w" sizes="148px" alt="' + im.alt + '" loading="lazy" decoding="async" width="148" height="209" onerror="__imgFallback(this)">';
       }).join('') + '</div>' +
       '<p class="d-hint">اسحب الصور بالصبع تشوف الباقي</p>' : '') +
       (list.length ? '<ul class="d-list">' + list.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul>' : '');
@@ -333,7 +333,7 @@ export default function startPage() {
     if (imgs.length) {
       html += '<h3 class="detail-h">شوف اللي جوّه</h3>';
       html += '<div class="d-imgs">' + imgs.map(function (im) {
-        return '<img src="' + im.src + '" srcset="' + im.src.replace(/\.webp$/, '-sm.webp') + ' 450w, ' + im.src + ' 900w" sizes="148px" alt="' + im.alt + '" loading="lazy" decoding="async" width="148" height="209">';
+        return '<img src="' + im.src + '" srcset="' + im.src.replace(/\.webp$/, '-sm.webp') + ' 450w, ' + im.src + ' 900w" sizes="148px" alt="' + im.alt + '" loading="lazy" decoding="async" width="148" height="209" onerror="__imgFallback(this)">';
       }).join('') + '</div>';
       html += '<p class="d-hint">اسحب الصور بالصبع تشوف الباقي</p>';
     }
