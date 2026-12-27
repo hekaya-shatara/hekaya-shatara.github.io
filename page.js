@@ -402,7 +402,7 @@ export default function startPage() {
       var btn = cards[i].querySelector('.js-add');
       var on = !!(window.hekayaPick && window.hekayaPick.has(key));
       if (on) cards[i].classList.add('in-cart'); else cards[i].classList.remove('in-cart');
-      if (btn) btn.textContent = on ? '✓ مضاف' : 'أضف';
+      if (btn) btn.textContent = on ? 'شيله من السلة' : 'أضف';
     }
     if (cartBar) {
       var show = st.n > 0 && !document.body.classList.contains('detail-open') && !document.body.classList.contains('tab-done') && !document.body.classList.contains('tab-order');
@@ -422,7 +422,7 @@ export default function startPage() {
     }
     if (detailBar && detailBarAdd && currentBook) {
       var added = !!(window.hekayaPick && window.hekayaPick.has(currentBook));
-      detailBarAdd.textContent = added ? '✓ مضاف' : 'اشتري';
+      detailBarAdd.textContent = added ? 'شيله من السلة' : 'اشتري';
       detailBarAdd.classList.toggle('is-added', added);
     }
   }
