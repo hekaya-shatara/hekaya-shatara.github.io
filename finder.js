@@ -244,4 +244,19 @@
     setPressed(qKids, state.kids);
     render();
   });
+
+  /* ---------- فتح وقفل قسم الأسئلة ---------- */
+  function initFinderToggle() {
+    var t = document.getElementById('fdToggle');
+    var b = document.getElementById('fdBody');
+    if (!t || !b) return;
+    t.addEventListener('click', function () {
+      var open = t.getAttribute('aria-expanded') === 'true';
+      t.setAttribute('aria-expanded', open ? 'false' : 'true');
+      b.hidden = open;
+      if (!open) { b.style.animation = 'none'; void b.offsetWidth; b.style.animation = ''; }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initFinderToggle);
+  else initFinderToggle();
 })();
