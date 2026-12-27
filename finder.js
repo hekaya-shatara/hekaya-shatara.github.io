@@ -262,6 +262,42 @@
     wireToggle('faqToggle', 'faqBody');
     wireToggle('insideMoreToggle', 'insideMore');
   }
+  /* ---------- فتح وقفل قسم «إيه اللي جوّه» ---------- */
+  function initInsideSection() {
+    var it = document.getElementById('insideToggle');
+    var ib = document.getElementById('insideBody');
+    var sec = document.getElementById('inside');
+    if (!it || !ib) return;
+    var label = it.querySelector('span');
+    var head = sec ? sec.querySelector('.section-head') : null;
+    function setOpen(open) {
+      it.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ib.hidden = !open;
+      if (sec) sec.classList.toggle('acc-closed', !open);
+      if (label) label.textContent = open ? 'اقفل التفاصيل' : 'شوف إيه اللي جوّه الكتاب';
+      if (head) head.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    setOpen(false);
+    it.addEventListener('click', function () {
+      setOpen(it.getAttribute('aria-expanded') !== 'true');
+    });
+    if (head) {
+      head.style.cursor = 'pointer';
+      head.setAttribute('role', 'button');
+      head.setAttribute('tabindex', '0');
+      head.setAttribute('aria-controls', 'insideBody');
+      head.setAttribute('aria-expanded', 'false');
+      function toggleHead(e) {
+        if (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ') return;
+        e.preventDefault();
+        setOpen(it.getAttribute('aria-expanded') !== 'true');
+      }
+      head.addEventListener('click', toggleHead);
+      head.addEventListener('keydown', toggleHead);
+    }
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initInsideSection);
+  else initInsideSection();
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initFinderToggle);
   else initFinderToggle();
 })();

@@ -662,7 +662,6 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .support-note{font-size:13px;color:#6B6350;line-height:1.8;margin:0;max-width:36ch}
 @media (min-width:760px){.bundle-cta{flex:0 0 auto;align-items:flex-start}}
 
-
 /* ---------- inside ---------- */
 .inside{background:linear-gradient(180deg,rgba(245,231,201,.5),rgba(251,243,226,0))}
 .inside-grid{display:grid;gap:14px;margin-top:26px}
@@ -969,7 +968,6 @@ body.drawer-open{overflow:hidden}
 }
 .inline-link:hover { color: var(--gold-deep, #a9772a); }
 
-
 /* ---------- free sample form ---------- */
 .sample-form{margin-top:18px}
 .sample-label{display:block;font-size:14px;font-weight:800;color:var(--muted);margin-bottom:8px}
@@ -997,7 +995,6 @@ body.drawer-open{overflow:hidden}
   .sample-row .btn{flex:1 1 100%}
   .sample-done-actions .btn{flex:1 1 100%}
 }
-
 
 /* ---------- order form ---------- */
 .order-card{margin-top:24px;background:var(--paper);border:2px solid rgba(22,35,63,.10);border-radius:22px;padding:26px 24px;box-shadow:var(--shadow-sm)}
@@ -1421,7 +1418,6 @@ section[id]{scroll-margin-top:132px}
 #inside .shots{grid-template-columns:1fr!important}
 #inside .inside-grid{display:grid;grid-template-columns:1fr;gap:10px}
 @media(min-width:760px){#inside .inside-grid{grid-template-columns:1fr 1fr}}
-#insideToggle{display:none!important}
 #sample{padding:18px 0 10px!important}
 #faq .fd-toggle{font-size:17px}
 
@@ -1468,7 +1464,6 @@ section[id]{scroll-margin-top:132px}
     <button class="tab" type="button" data-tab="order">الطلب <span class="tab-n" id="tabN">(0)</span></button>
     <button class="tab" type="button" data-tab="done">تم</button>
   </nav>
-
 
 <main id="top">
 
@@ -1553,7 +1548,6 @@ section[id]{scroll-margin-top:132px}
     </div>
   </section>
 
-
   <!-- ================= ساعدني أختار (تفاعلي) ================= -->
 
   <section class="top-pitch">
@@ -1585,8 +1579,6 @@ section[id]{scroll-margin-top:132px}
     </div>
   </section>
 
-
-
   <!-- ================= HOW TO BUY (before the cards) ================= -->
   
 
@@ -1604,7 +1596,6 @@ section[id]{scroll-margin-top:132px}
     <div class="wrap">
 
       
-
 
       <!-- ===== النسخة العربية ===== -->
       <div class="edition reveal" id="books-ar">
@@ -2017,6 +2008,7 @@ section[id]{scroll-margin-top:132px}
         <p class="section-sub">مش تلوين وخلاص. كل صفحة بتخلّي الطفل يقرأ، يكتب، ويعرف الحرف من شكله.</p>
       </header>
       <button class="acc-toggle" id="insideToggle" type="button" aria-expanded="false" aria-controls="insideBody"><span>شوف إيه اللي جوّه الكتاب</span><i class="acc-chev" aria-hidden="true">⌄</i></button>
+      <div id="insideBody" hidden>
       <div class="inside-grid">
         <div class="inside-card reveal">
           <span class="inside-num">1</span>
@@ -2078,28 +2070,11 @@ section[id]{scroll-margin-top:132px}
           </figure>
         </div>
       </div>
+      </div>
     </div>
   </section>
 
-  <section id="sample" class="section sample">
-    <div class="wrap sample-grid">
-      <div class="sample-copy reveal">
-        <p class="eyebrow">قبل ما تشتري</p>
-        <h2>خد 5 بطاقات مجانًا</h2>
-        <p>
-          عيّنة حقيقية من نفس الشغل: خمس بطاقات حرف وحيوان (أ · ب · ت · ث · ج) من النسخة العربية، جاهزة للطباعة.
-          اطبعها، شوف الخط والوضوح، وبعدين قرّر.
-        </p>
-        <p class="sample-cta"><a class="btn btn-primary" id="sampleGo"
-             href="hekaya-sample.pdf">حمّل العيّنة مجانًا</a></p>
-        <p class="sample-note">العيّنة تتنزّل على طول — خمس بطاقات حروف جاهزة للطباعة. مجانًا تمامًا، ومن غير أي دفع.</p>
-      </div>
-      <div class="sample-art reveal" aria-hidden="true">
-        <img src="covers/a53e8985ed.webp" alt="" width="442" height="596" class="sample-img sample-img--a">
-        <img src="covers/9324db6a4e.webp" alt="" width="442" height="596" class="sample-img sample-img--b">
-      </div>
-    </div>
-  </section>
+  
 
   <section id="finder" class="section finder">
     <div class="wrap">
@@ -2240,7 +2215,6 @@ section[id]{scroll-margin-top:132px}
     </div>
       </div>
   </section>
-
 
   <!-- ================= PICK YOUR OWN BUNDLE ================= -->
   <div class="cart-bar" id="cartBar" hidden>
@@ -2390,7 +2364,6 @@ section[id]{scroll-margin-top:132px}
     </div>
   </section>
 
-
   <!-- ================= ORDER FORM ================= -->
   <section id="order" class="section order">
     <div class="wrap">
@@ -2489,7 +2462,6 @@ section[id]{scroll-margin-top:132px}
 
   <!-- ================= INSIDE ================= -->
 
-
   <!-- ================= HOW ================= -->
   <section id="how" class="section how">
     <div class="wrap">
@@ -2574,10 +2546,6 @@ section[id]{scroll-margin-top:132px}
   </div>
 </footer>
 
-
-
-
-
 <!-- شريط السلة الثابت -->
 <!-- شريط الشراء الثابت في صفحة الكتاب -->
 <div class="detail-bar" id="detailBar" hidden>
@@ -2586,6 +2554,6 @@ section[id]{scroll-margin-top:132px}
     <button class="btn btn-gold js-add" id="detailBarAdd" type="button" data-add="">اشتري</button>
   </div>
 </div>
-<script type="module">import startPage from "./page.js?v=86"; import "./lightbox.js?v=3"; import "./finder.js?v=5"; startPage();</script>
+<script type="module">import startPage from "./page.js?v=87"; import "./lightbox.js?v=3"; import "./finder.js?v=6"; startPage();</script>
 </body>
 </html>

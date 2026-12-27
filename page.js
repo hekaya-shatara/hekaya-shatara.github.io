@@ -289,7 +289,7 @@ export default function startPage() {
     panel.hidden = true;
     panel.innerHTML =
       (imgs.length ? '<div class="d-imgs">' + imgs.map(function (im) {
-        return '<img src="' + im.src + '" alt="' + im.alt + '" loading="lazy" decoding="async" width="148" height="209">';
+        return '<img src="' + im.src + '" srcset="' + im.src.replace(/\.webp$/, '-sm.webp') + ' 450w, ' + im.src + ' 900w" sizes="148px" alt="' + im.alt + '" loading="lazy" decoding="async" width="148" height="209">';
       }).join('') + '</div>' +
       '<p class="d-hint">اسحب الصور بالصبع تشوف الباقي</p>' : '') +
       (list.length ? '<ul class="d-list">' + list.map(function (t) { return '<li>' + t + '</li>'; }).join('') + '</ul>' : '');
@@ -333,7 +333,7 @@ export default function startPage() {
     if (imgs.length) {
       html += '<h3 class="detail-h">شوف اللي جوّه</h3>';
       html += '<div class="d-imgs">' + imgs.map(function (im) {
-        return '<img src="' + im.src + '" alt="' + im.alt + '" loading="lazy" decoding="async" width="148" height="209">';
+        return '<img src="' + im.src + '" srcset="' + im.src.replace(/\.webp$/, '-sm.webp') + ' 450w, ' + im.src + ' 900w" sizes="148px" alt="' + im.alt + '" loading="lazy" decoding="async" width="148" height="209">';
       }).join('') + '</div>';
       html += '<p class="d-hint">اسحب الصور بالصبع تشوف الباقي</p>';
     }
@@ -498,20 +498,6 @@ export default function startPage() {
   if (doneHost && orderDoneEl) doneHost.appendChild(orderDoneEl);
   setTab(tabLoad());
 
-  /* ---------- Accordion ---------- */
-  var insideSec = document.getElementById('inside');
-  var insideToggle = document.getElementById('insideToggle');
-  if (insideSec && insideToggle) {
-    /* القسم مفتوح افتراضيًا — الكروت ظاهرة للزائر */
-    insideSec.classList.remove('acc-closed');
-    insideToggle.setAttribute('aria-expanded', 'true');
-    insideToggle.addEventListener('click', function () {
-      var closed = insideSec.classList.toggle('acc-closed');
-      insideToggle.setAttribute('aria-expanded', closed ? 'false' : 'true');
-      var lab = insideToggle.querySelector('span');
-      if (lab) lab.textContent = closed ? 'شوف إيه اللي جوّه الكتاب' : 'اقفل التفاصيل';
-    });
-  }
 
   var accordionEl = document.querySelector('.accordion');
   if (accordionEl) accordionEl.classList.add('acc-ready');
