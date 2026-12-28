@@ -4,8 +4,8 @@
    1) ضيف سطر في SECTIONS تحت بالـ id والعنوان اللي العميل يشوفه.
    2) حط على كارت الكتاب data-sec="id".
       (أي كتاب من غير data-sec بيتحسب في «كتب تعليمية».)
-   القسم بيظهر في القائمة لوحده أول ما يبقى فيه كتاب واحد على الأقل،
-   وبيختفي لوحده لو فضل فاضي — مش محتاج تلمس حاجة تانية. */
+   القسم بيظهر في القائمة على طول: وهو فاضي بيبقى شكله «قريبًا» ومش بيتكبس،
+   وأول ما يبقى فيه كتاب واحد بيبقى بينفتح عادي — من غير أي شغل تاني. */
 
 export default function initMenu() {
   'use strict';
@@ -49,15 +49,25 @@ export default function initMenu() {
 
   /* ---------- القائمة ---------- */
   function renderList() {
-    var html = '';
+    var html = '<li><button class="menu-item" type="button" data-all="1">' +
+      '<span class="menu-item-t">كل الكتب</span>' +
+      '<span class="menu-item-arrow" aria-hidden="true">←</span>' +
+      '</button></li>';
     for (var i = 0; i < SECTIONS.length; i++) {
       var n = countIn(SECTIONS[i].id);
-      if (!n) continue; /* قسم فاضي ميظهرش */
-      html += '<li><button class="menu-item" type="button" data-sec="' + SECTIONS[i].id + '">' +
-        '<span class="menu-item-t">' + SECTIONS[i].title + '</span>' +
-        '<span class="menu-item-n">' + ar(n) + ' كتاب</span>' +
-        '<span class="menu-item-arrow" aria-hidden="true">←</span>' +
-        '</button></li>';
+      if (n) {
+        html += '<li><button class="menu-item" type="button" data-sec="' + SECTIONS[i].id + '">' +
+          '<span class="menu-item-t">' + SECTIONS[i].title + '</span>' +
+          '<span class="menu-item-n">' + ar(n) + ' كتاب</span>' +
+          '<span class="menu-item-arrow" aria-hidden="true">←</span>' +
+          '</button></li>';
+      } else {
+        /* قسم لسه فاضي: ظاهر بس مش بيتكبس */
+        html += '<li><div class="menu-item is-soon" aria-disabled="true">' +
+          '<span class="menu-item-t">' + SECTIONS[i].title + '</span>' +
+          '<span class="menu-soon">قريبًا</span>' +
+          '</div></li>';
+      }
     }
     list.innerHTML = html;
   }
@@ -119,10 +129,10 @@ export default function initMenu() {
 
   list.addEventListener('click', function (e) {
     var it = e.target && e.target.closest ? e.target.closest('.menu-item') : null;
-    if (!it) return;
-    var id = it.getAttribute('data-sec');
+    if (!it || it.classList.contains('is-soon')) return;
     closeMenu();
-    openSection(id);
+    if (it.getAttribute('data-all')) openAll();
+    else openSection(it.getAttribute('data-sec'));
   });
 
   /* ---------- صفحة القسم ---------- */
@@ -161,6 +171,14 @@ export default function initMenu() {
     if (secBar) secBar.hidden = true;
     var offs = document.querySelectorAll('#books .is-off');
     for (var i = 0; i < offs.length; i++) offs[i].classList.remove('is-off');
+    window.scrollTo(0, 0);
+  }
+
+  /* «كل الكتب» = الكتالوج كامل زي الصفحة العادية */
+  function openAll() {
+    if (window.hekayaSetTab) window.hekayaSetTab('books');
+    if (history.state && history.state.sec) history.back();
+    else closeSection();
     window.scrollTo(0, 0);
   }
 
