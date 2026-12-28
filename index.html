@@ -1505,6 +1505,46 @@ body.sec-mode .hero,body.sec-mode .strip,body.sec-mode .top-pitch,body.sec-mode 
 body.sec-mode #finder,body.sec-mode #faq,body.sec-mode #pick,body.sec-mode #order,
 body.sec-mode #how,body.sec-mode .cta-band,body.sec-mode #done,body.sec-mode #buy{display:none!important}
 </style>
+
+<style id="rv-css">
+/* ===== تقييمات الكتاب (آخر صفحة الكتاب) ===== */
+.rv{margin:26px 0 8px;padding:18px 16px 16px;background:var(--paper);border:1.5px solid rgba(24,36,79,.12);border-radius:22px;text-align:start}
+.rv-title{margin:0 0 10px;font-family:var(--head);font-size:19px;color:var(--navy)}
+.rv-loading,.rv-empty{margin:6px 0 14px;font-size:14px;line-height:1.7;color:var(--muted)}
+.rv-sum{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px}
+.rv-sum-t{font-size:13.5px;font-weight:800;color:var(--muted)}
+.rv-sum-t strong{font-family:var(--head);font-size:17px;color:var(--navy)}
+.rv-stars-view{display:inline-flex;gap:2px;line-height:1}
+.rv-star{font-size:17px;color:rgba(24,36,79,.18)}
+.rv-star.is-on{color:#F2B33D}
+.rv-list{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:12px}
+.rv-item{background:#fff;border:1px solid rgba(24,36,79,.10);border-radius:16px;padding:12px 13px}
+.rv-item-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:4px}
+.rv-who{font-size:13.5px;font-weight:800;color:var(--navy)}
+.rv-date{font-size:11.5px;color:var(--muted);margin-inline-start:auto}
+.rv-txt{margin:0;font-size:14px;line-height:1.75;color:var(--ink)}
+.rv-form{margin-top:16px;padding-top:14px;border-top:1px dashed rgba(24,36,79,.18);display:grid;gap:10px}
+.rv-form-t{margin:0;font-size:15px;font-weight:800;color:var(--navy)}
+.rv-pick{display:flex;gap:4px}
+.rv-pick-b{
+  appearance:none;border:0;background:transparent;padding:2px 2px;cursor:pointer;line-height:1;
+  font-size:31px;color:rgba(24,36,79,.18);transition:transform .12s,color .12s;
+}
+.rv-pick-b.is-on{color:#F2B33D}
+.rv-pick-b:active{transform:scale(.92)}
+.rv-pick-b:focus-visible{outline:3px solid var(--gold);outline-offset:1px;border-radius:8px}
+.rv-name,.rv-text{
+  width:100%;font-family:var(--body);font-size:14.5px;color:var(--ink);
+  background:#fff;border:1.5px solid rgba(24,36,79,.16);border-radius:14px;padding:11px 13px;
+}
+.rv-text{resize:vertical;min-height:76px;line-height:1.6}
+.rv-name:focus,.rv-text:focus{outline:none;border-color:var(--navy)}
+.rv-gotcha{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.rv-send{justify-self:start}
+.rv-msg{margin:0;font-size:13.5px;font-weight:800;line-height:1.6;min-height:1em}
+.rv-msg.is-ok{color:#3F8A4A}
+.rv-msg.is-err{color:#C0392B}
+</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Product", "name": "كتاب الحروف العربي — تلوين وكتابة (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الحروف الإنجليزي — تلوين وتتبّع (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الحيوانات الإنجليزي — من A لـZ (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الأرقام الإنجليزي — Numbers 0 to 20 (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الأرقام والتتبع — أرقام 0 لـ20 (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الألوان — 12 لون (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الأشكال — 12 شكل (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الفواكه — 27 فاكهة (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الخضروات — 28 خضرة (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الحيوانات العربي — 60 حيوان (80 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "60", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الأنشطة — 150 صفحة (تفاعلي)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "100", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}, {"@type": "Product", "name": "كتاب الحساب — جمع وطرح وضرب وقسمة (90 صفحة)", "description": "كتاب تلوين PDF للطباعة في البيت — نسخة ألوان للموبايل والتابلت ونسخة أبيض وأسود للطبع.", "image": "https://hekaya-shatara.github.io/og/og-cover.jpg", "brand": {"@type": "Brand", "name": "حكاية وشطارة"}, "offers": {"@type": "Offer", "price": "65", "priceCurrency": "EGP", "availability": "https://schema.org/InStock", "url": "https://hekaya-shatara.github.io/"}}]}</script>
 </head>
 <body>
@@ -2647,6 +2687,6 @@ body.sec-mode #how,body.sec-mode .cta-band,body.sec-mode #done,body.sec-mode #bu
     <button class="btn btn-gold js-add" id="detailBarAdd" type="button" data-add="">اشتري</button>
   </div>
 </div>
-<script type="module">import startPage from "./page.js?v=88"; import "./lightbox.js?v=3"; import "./finder.js?v=6"; import initMenu from "./menu.js?v=4"; startPage(); initMenu();</script>
+<script type="module">import startPage from "./page.js?v=89"; import "./lightbox.js?v=3"; import "./finder.js?v=6"; import initMenu from "./menu.js?v=4"; import initReviews from "./reviews.js?v=1"; startPage(); initMenu(); initReviews();</script>
 </body>
 </html>
