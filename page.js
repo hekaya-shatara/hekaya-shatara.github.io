@@ -315,7 +315,7 @@ export default function startPage() {
   var detailHidden = [];
   var detailSavedY = 0;
 
-  function openBook(key) {
+  function openBook(key, opts) {
     if (!detailSec || !detailBody) return;
     var card = document.querySelector('.book[data-book="' + key + '"]');
     if (!card) return;
@@ -361,10 +361,22 @@ export default function startPage() {
       if (detailBarAdd) detailBarAdd.setAttribute('data-add', key);
     }
     if (window.hekayaSyncCart) window.hekayaSyncCart();
-    window.scrollTo(0, 0);
+    jumpTop(0);
+    if (!opts || !opts.fromHistory) {
+      try { history.pushState({ hekayaBook: key }, '', '#/b/' + key); } catch (e) {}
+    }
   }
 
-  function closeBook() {
+  /* سكرول فوري (من غير smooth) عشان الصفحة تظهر على طول من غير ما تحتاج سحب */
+  function jumpTop(y) {
+    var de = document.documentElement;
+    var prev = de.style.scrollBehavior;
+    de.style.scrollBehavior = 'auto';
+    window.scrollTo(0, y || 0);
+    de.style.scrollBehavior = prev;
+  }
+
+  function closeBook(opts) {
     for (var i = 0; i < detailHidden.length; i++) detailHidden[i].hidden = false;
     detailHidden = [];
     if (detailSec) detailSec.hidden = true;
@@ -372,15 +384,26 @@ export default function startPage() {
     currentBook = '';
     if (detailBar) detailBar.hidden = true;
     if (window.hekayaSyncCart) window.hekayaSyncCart();
-    window.scrollTo(0, detailSavedY);
+    jumpTop(detailSavedY);
+    if (!opts || !opts.fromHistory) {
+      if (history.state && history.state.hekayaBook) { history.back(); return; }
+      try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    }
   }
 
-  if (detailBack) detailBack.addEventListener('click', closeBook);
+  if (detailBack) detailBack.addEventListener('click', function () { closeBook(); });
+
+  /* زرار رجوع المتصفح: يقفل صفحة الكتاب بدل ما يخرج من الموقع */
+  window.addEventListener('popstate', function () {
+    var m = /^#\/b\/([\w-]+)$/.exec(location.hash || '');
+    if (m) { if (currentBook !== m[1]) openBook(m[1], { fromHistory: true }); }
+    else if (currentBook) closeBook({ fromHistory: true });
+  });
 
   /* لينك مباشر لصفحة كتاب: #/b/<key> */
   (function deepBook() {
     var m = /^#\/b\/([\w-]+)$/.exec(location.hash || '');
-    if (m) setTimeout(function () { openBook(m[1]); }, 80);
+    if (m) setTimeout(function () { openBook(m[1], { fromHistory: true }); }, 80);
   })();
   document.querySelectorAll('.js-openbook, .js-details').forEach(function (el) {
     el.addEventListener('click', function () { openBook(el.getAttribute('data-key')); });
