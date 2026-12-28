@@ -84,12 +84,12 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-6.webp' },
     ],
     'numbers-ar': [
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-1.webp' },
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-2.webp' },
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-3.webp' },
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-4.webp' },
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-5.webp' },
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-6.webp' },
+      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-1.webp' },
+      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-2.webp' },
+      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-3.webp' },
+      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-4.webp' },
+      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-5.webp' },
+      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-6.webp' },
     ],
     'colors-ar': [
       { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-1.webp' },
@@ -156,12 +156,12 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-6.webp' },
     ],
     'numbers-en': [
-      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-1.webp' },
-      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-2.webp' },
-      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-3.webp' },
-      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-4.webp' },
-      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-5.webp' },
-      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-6.webp' },
+      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/v2/numbers-en-1.webp' },
+      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/v2/numbers-en-2.webp' },
+      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/v2/numbers-en-3.webp' },
+      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/v2/numbers-en-4.webp' },
+      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/v2/numbers-en-5.webp' },
+      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/v2/numbers-en-6.webp' },
     ],
   };
 
