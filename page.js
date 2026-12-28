@@ -73,6 +73,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-3.webp' },
       { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-4.webp' },
       { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-5.webp' },
+      { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-6.webp' },
     ],
     'math-ar': [
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-1.webp' },
@@ -80,6 +81,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-3.webp' },
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-4.webp' },
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-5.webp' },
+      { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-6.webp' },
     ],
     'numbers-ar': [
       { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-1.webp' },
@@ -87,6 +89,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-3.webp' },
       { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-4.webp' },
       { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-5.webp' },
+      { alt: 'صفحة من كتاب الأرقام', src: 'inside/numbers-ar-6.webp' },
     ],
     'colors-ar': [
       { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-1.webp' },
@@ -94,6 +97,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-3.webp' },
       { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-4.webp' },
       { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-5.webp' },
+      { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-6.webp' },
     ],
     'shapes-ar': [
       { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-1.webp' },
@@ -101,6 +105,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-3.webp' },
       { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-4.webp' },
       { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-5.webp' },
+      { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-6.webp' },
     ],
     'fruits-ar': [
       { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-1.webp' },
@@ -108,6 +113,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-3.webp' },
       { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-4.webp' },
       { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-5.webp' },
+      { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-6.webp' },
     ],
     'veg-ar': [
       { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-1.webp' },
@@ -115,6 +121,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-3.webp' },
       { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-4.webp' },
       { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-5.webp' },
+      { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-6.webp' },
     ],
     'animals-ar': [
       { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-1.webp' },
@@ -122,6 +129,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-3.webp' },
       { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-4.webp' },
       { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-5.webp' },
+      { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-6.webp' },
     ],
     'activities-ar': [
       { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-1.webp' },
@@ -129,6 +137,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-3.webp' },
       { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-4.webp' },
       { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-5.webp' },
+      { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-6.webp' },
     ],
     'letters-en': [
       { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-1.webp' },
@@ -136,6 +145,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-3.webp' },
       { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-4.webp' },
       { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-5.webp' },
+      { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-6.webp' },
     ],
     'animals-en': [
       { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-1.webp' },
@@ -143,6 +153,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-3.webp' },
       { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-4.webp' },
       { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-5.webp' },
+      { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-6.webp' },
     ],
     'numbers-en': [
       { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-1.webp' },
@@ -150,6 +161,7 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-3.webp' },
       { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-4.webp' },
       { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-5.webp' },
+      { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-6.webp' },
     ],
   };
 

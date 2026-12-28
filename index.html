@@ -1255,8 +1255,8 @@ body{background:linear-gradient(180deg,#FDF7E9 0%,#FBF4E5 38%,#F8EEDA 100%)}
 
 /* شوف اللي جوّه — سطر صور يتسحب بالصبع */
 .book-more{padding-top:6px}
-.d-imgs{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:14px 0 4px;padding:0 2px 10px;scrollbar-width:thin}
-.d-imgs img{flex:0 0 auto;width:148px;height:209px;border-radius:16px;border:1px solid rgba(24,36,79,.14);background:#fff;box-shadow:0 8px 18px -12px rgba(24,36,79,.45);scroll-snap-align:start}
+.d-imgs{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;touch-action:pan-x;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;margin:14px 0 4px;padding:0 2px 10px;scrollbar-width:thin}
+.d-imgs img{flex:0 0 auto;width:148px;height:209px;border-radius:16px;border:1px solid rgba(24,36,79,.14);background:#fff;box-shadow:0 8px 18px -12px rgba(24,36,79,.45);scroll-snap-align:start;-webkit-user-drag:none;user-select:none}
 .d-imgs::-webkit-scrollbar{height:5px}
 .d-imgs::-webkit-scrollbar-thumb{background:rgba(24,36,79,.22);border-radius:9px}
 .d-hint{font-size:12px;color:var(--muted);margin:2px 0 0}
@@ -2687,6 +2687,6 @@ body.sec-mode #how,body.sec-mode .cta-band,body.sec-mode #done,body.sec-mode #bu
     <button class="btn btn-gold js-add" id="detailBarAdd" type="button" data-add="">اشتري</button>
   </div>
 </div>
-<script type="module">import startPage from "./page.js?v=91"; import "./lightbox.js?v=3"; import "./finder.js?v=6"; import initMenu from "./menu.js?v=4"; import initReviews from "./reviews.js?v=2"; startPage(); initMenu(); initReviews();</script>
+<script type="module">import startPage from "./page.js?v=92"; import "./lightbox.js?v=4"; import "./finder.js?v=6"; import initMenu from "./menu.js?v=4"; import initReviews from "./reviews.js?v=2"; startPage(); initMenu(); initReviews();</script>
 </body>
 </html>

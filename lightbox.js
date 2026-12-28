@@ -321,11 +321,13 @@
 
   function openFromNode(node) {
     var grid = node.closest('.book-grid');
+    var row = node.closest('.d-imgs');
     var inside = node.closest('.inside-grid');
     var detail = node.closest('#detail, .detail-cover');
     var list = null, target = node;
 
     if (grid) list = collect(grid.querySelectorAll('.cover-img'));
+    else if (row) list = collect(row.querySelectorAll('img'));
     else if (inside) list = collect(inside.querySelectorAll('img'));
     else if (detail) list = collect(detail.querySelectorAll('img, .cover-img'));
 
