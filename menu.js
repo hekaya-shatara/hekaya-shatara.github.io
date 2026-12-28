@@ -4,8 +4,8 @@
    1) ضيف سطر في SECTIONS تحت بالـ id والعنوان اللي العميل يشوفه.
    2) حط على كارت الكتاب data-sec="id".
       (أي كتاب من غير data-sec بيتحسب في «كتب تعليمية».)
-   القسم بيظهر في القائمة على طول: وهو فاضي بيبقى شكله «قريبًا» ومش بيتكبس،
-   وأول ما يبقى فيه كتاب واحد بيبقى بينفتح عادي — من غير أي شغل تاني. */
+   القسم بيظهر في القائمة لوحده أول ما يبقى فيه كتاب واحد على الأقل،
+   وبيختفي تاني لو فضل فاضي — من غير أي شغل تاني. */
 
 export default function initMenu() {
   'use strict';
@@ -61,13 +61,8 @@ export default function initMenu() {
           '<span class="menu-item-n">' + ar(n) + ' كتاب</span>' +
           '<span class="menu-item-arrow" aria-hidden="true">←</span>' +
           '</button></li>';
-      } else {
-        /* قسم لسه فاضي: ظاهر بس مش بيتكبس */
-        html += '<li><div class="menu-item is-soon" aria-disabled="true">' +
-          '<span class="menu-item-t">' + SECTIONS[i].title + '</span>' +
-          '<span class="menu-soon">قريبًا</span>' +
-          '</div></li>';
       }
+      /* قسم لسه فاضي مبيظهرش خالص — قسم فاضي بيخلي المتجر شكله ناقص */
     }
     list.innerHTML = html;
   }
@@ -129,7 +124,7 @@ export default function initMenu() {
 
   list.addEventListener('click', function (e) {
     var it = e.target && e.target.closest ? e.target.closest('.menu-item') : null;
-    if (!it || it.classList.contains('is-soon')) return;
+    if (!it) return;
     closeMenu();
     if (it.getAttribute('data-all')) openAll();
     else openSection(it.getAttribute('data-sec'));
