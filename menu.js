@@ -87,7 +87,8 @@ export default function initMenu() {
     hideTimer = setTimeout(function () {
       if (!root.classList.contains('is-open')) root.hidden = true;
     }, 320);
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
+    if (lastFocus && lastFocus.focus && lastFocus !== document.body) lastFocus.focus();
+    else if (btn.focus) btn.focus();
   }
 
   btn.addEventListener('click', function () {
