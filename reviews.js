@@ -13,8 +13,11 @@ export default function initReviews() {
   var data = null;
   var loading = null;
 
-  function ar(n) {
-    return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
+  var MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+  function fmtDate(d) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(d || ''));
+    if (!m) return String(d || '');
+    return Number(m[3]) + ' ' + (MONTHS[Number(m[2]) - 1] || '') + ' ' + m[1];
   }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -60,13 +63,13 @@ export default function initReviews() {
 
       if (revs.length) {
         html += '<div class="rv-sum">' + starsHtml(Math.round(avg)) +
-          '<span class="rv-sum-t"><strong>' + avg + '</strong> من 5 · ' + ar(revs.length) + (revs.length === 1 ? ' تقييم' : ' تقييم') + '</span></div>';
+          '<span class="rv-sum-t"><strong>' + avg + '</strong> من 5 · ' + revs.length + ' تقييم' + '</span></div>';
         html += '<ul class="rv-list">';
         revs.forEach(function (r) {
           html += '<li class="rv-item">' +
             '<div class="rv-item-top">' + starsHtml(Number(r.s) || 0) +
             '<span class="rv-who">' + esc(r.n || 'عميل') + '</span>' +
-            (r.d ? '<span class="rv-date">' + esc(r.d) + '</span>' : '') +
+            (r.d ? '<span class="rv-date">' + esc(fmtDate(r.d)) + '</span>' : '') +
             '</div>' +
             (r.t ? '<p class="rv-txt">' + esc(r.t) + '</p>' : '') +
             '</li>';
@@ -99,6 +102,7 @@ export default function initReviews() {
     var pick = host.querySelector('.rv-pick');
     var chosen = 0;
     var btns = host.querySelectorAll('.rv-pick-b');
+    var msg = host.querySelector('.rv-msg');
 
     function paint(v) {
       for (var i = 0; i < btns.length; i++) {
@@ -112,6 +116,7 @@ export default function initReviews() {
       if (!b) return;
       chosen = Number(b.getAttribute('data-v')) || 0;
       paint(chosen);
+      if (msg && msg.classList.contains('is-err')) { msg.textContent = ''; msg.className = 'rv-msg'; }
     });
     pick.addEventListener('keydown', function (e) {
       if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
@@ -123,7 +128,6 @@ export default function initReviews() {
     });
 
     var form = host.querySelector('.rv-form');
-    var msg = host.querySelector('.rv-msg');
     var send = host.querySelector('.rv-send');
 
     var LAST = 'hekaya-rv-' + key;
