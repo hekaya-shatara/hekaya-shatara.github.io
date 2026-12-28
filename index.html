@@ -1498,8 +1498,8 @@ body.menu-open{overflow:hidden}
 }
 .sec-back:hover{background:rgba(24,36,79,.05)}
 .sec-back:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.sec-title{margin:0;font-family:var(--head);font-size:25px;color:var(--navy);line-height:1.25;width:100%}
-.sec-sub{margin:0;font-size:13.5px;font-weight:800;color:var(--muted)}
+.sec-title{flex:1;min-width:0;margin:0;font-family:var(--head);font-size:25px;color:var(--navy);line-height:1.25}
+.sec-sub{margin:0;width:100%;font-size:13.5px;font-weight:800;color:var(--muted)}
 .book.is-off,.edition.is-off{display:none!important}
 body.sec-mode .hero,body.sec-mode .strip,body.sec-mode .top-pitch,body.sec-mode #inside,
 body.sec-mode #finder,body.sec-mode #faq,body.sec-mode #pick,body.sec-mode #order,
@@ -1683,8 +1683,8 @@ body.sec-mode #how,body.sec-mode .cta-band,body.sec-mode #done,body.sec-mode #bu
 
       <!-- شريط صفحة القسم (بيظهر لما تفتح قسم من القائمة) -->
       <div class="sec-bar" id="secBar" hidden>
-        <button class="sec-back" id="secBack" type="button">→ كل الكتب</button>
         <h2 class="sec-title" id="secTitle"></h2>
+        <button class="sec-back" id="secBack" type="button">→ كل الكتب</button>
         <p class="sec-sub" id="secSub"></p>
       </div>
 
