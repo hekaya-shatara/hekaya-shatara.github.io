@@ -376,6 +376,12 @@ export default function startPage() {
   }
 
   if (detailBack) detailBack.addEventListener('click', closeBook);
+
+  /* لينك مباشر لصفحة كتاب: #/b/<key> */
+  (function deepBook() {
+    var m = /^#\/b\/([\w-]+)$/.exec(location.hash || '');
+    if (m) setTimeout(function () { openBook(m[1]); }, 80);
+  })();
   document.querySelectorAll('.js-openbook, .js-details').forEach(function (el) {
     el.addEventListener('click', function () { openBook(el.getAttribute('data-key')); });
     el.addEventListener('keydown', function (e) {
