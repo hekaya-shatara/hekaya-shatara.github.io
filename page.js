@@ -21,7 +21,7 @@ export default function startPage() {
   var PRICING = {
     single: 60,
     math: 65,
-    act: 100,
+    act: 80,
     discount: { 2: 0.18, 3: 0.23, 4: 0.27 }
   };
 
@@ -40,7 +40,7 @@ export default function startPage() {
       'veg-ar': { name: 'كتاب الخضروات — 28 خضرة (80 صفحة)', price: 'single' },
       'activities-ar': { name: 'كتاب الأنشطة — 150 صفحة (تفاعلي)', price: 'act' },
       'numbers-en': { name: 'كتاب الأرقام الإنجليزي — Numbers 0 to 20 (80 صفحة)', price: 'single' },
-      'bundle-ar': { name: 'الكتابين مع بعض (كتاب الحروف العربي — تلوين وكتابة + كتاب الحيوانات الإنجليزي)', price: 'pair' },
+      'bundle-ar': { name: 'الكتابين مع بعض (كتاب الحروف العربي — تلوين وكتابة + كتاب الحيوانات العربي — 60 حيوان)', price: 'pair' },
       'bundle-en': { name: 'الكتابين الإنجليزيين مع بعض (الحروف + الحيوانات)', price: 'pair' },
       'sample': { name: 'العيّنة المجانية (5 بطاقات حرف وحيوان)', price: 'sample' }
     }
