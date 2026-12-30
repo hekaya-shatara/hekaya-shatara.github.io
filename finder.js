@@ -96,6 +96,14 @@
     var note = '';
     var lang = state.lang || 'ar';
 
+    if (lang === 'ramadan') {
+      return {
+        keys: ['ramadan-ar'],
+        note: '',
+        why: 'كتاب رمضان بيجهّز الطفل للشهر: حروف وكلمات رمضانية وأنشطة ومتاهات وأذكار، وبيوصلك ملون وأبيض وأسود.'
+      };
+    }
+
     if (state.goal === 'unsure') {
       keys = (lang === 'en') ? g.en.slice() : g.ar.slice();
       if (lang === 'both') keys = ['letters-ar-60', 'letters-en', 'numbers-ar'];
@@ -134,8 +142,12 @@
     } else {
       qLang.hidden = true;
     }
-    qKids.hidden = false;
-    if (!state.kids) { result.hidden = true; return; }
+    if (state.lang === 'ramadan') {
+      qKids.hidden = true;
+    } else {
+      qKids.hidden = false;
+      if (!state.kids) { result.hidden = true; return; }
+    }
 
     var picked = pickList();
     var keys = picked.keys;
@@ -148,7 +160,7 @@
     html += '<div class="fd-res-head"><p class="fd-res-title">الأنسب ليك: ' +
       (keys.length === 1 ? 'كتاب واحد' : keys.length + ' كتب') + '</p>' +
       (money.saving > 0 ? '<span class="fd-save">وفّرت ' + money.saving + ' جنيه</span>' : '') + '</div>';
-    html += '<p class="fd-res-why">' + g.why + (picked.note ? ' ' + picked.note : '') + '</p>';
+    html += '<p class="fd-res-why">' + (picked.why || g.why) + (picked.note ? ' ' + picked.note : '') + '</p>';
     html += '<div class="fd-books">';
     keys.forEach(function (k) {
       var b = BOOKS[k];
