@@ -368,7 +368,11 @@ export default function startPage() {
     var html = '';
     html += '<div class="detail-cover">' + (cover ? cover.innerHTML : '') + '</div>';
     html += '<h2 class="detail-title">' + (title ? title.innerHTML : '') + '</h2>';
-    html += '<div class="detail-price">' + (price ? price.innerHTML : '') + '</div>';
+    var waHref = WA_BY_BOOK[key] || ('https://wa.me/' + CONFIG.phone);
+    html += '<div class="detail-pricerow"><div class="detail-price">' + (price ? price.innerHTML : '') + '</div>' +
+      '<a class="detail-wa-btn" href="' + waHref + '" target="_blank" rel="noopener" aria-label="اطلب الكتاب ده على واتساب">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.35-.35.52-.52.17-.17.23-.3.35-.5.12-.2.06-.37-.06-.52-.12-.15-.62-1.5-.86-2.06-.22-.54-.46-.47-.63-.48h-.53c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35z"/><path d="M12 2a10 10 0 0 0-8.53 15.23L2 22l4.9-1.42A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.1.9.83-3.02-.2-.31A8.2 8.2 0 1 1 12 20.2z"/></svg>' +
+      'اطلب على واتساب</a></div>';
     html += '<button class="btn btn-gold detail-buy js-add" type="button" data-add="' + key + '">اشتري</button>';
     if (imgs.length) {
       html += '<h3 class="detail-h">شوف اللي جوّه</h3>';
