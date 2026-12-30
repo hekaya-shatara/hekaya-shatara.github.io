@@ -380,7 +380,6 @@ export default function startPage() {
     if (desc) html += '<p class="book-desc">' + desc.innerHTML + '</p>';
     if (chips) html += chips.outerHTML;
     html += '<button class="btn btn-gold detail-buy js-add" type="button" data-add="' + key + '">اشتري</button>';
-    if (WA_BY_BOOK[key]) html += '<p class="detail-wa"><a href="' + WA_BY_BOOK[key] + '" target="_blank" rel="noopener">أو اطلب الكتاب ده لوحده على واتساب</a></p>';
     html += '<div class="rv" id="bookReviews"></div>';
     detailBody.innerHTML = html;
     if (window.hekayaReviews) window.hekayaReviews.render(key);
