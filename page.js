@@ -714,9 +714,9 @@ export default function startPage() {
       var list = chosen.reduce(function (sum, b) {
         return sum + (itemPrice(b.getAttribute('data-pkey') || 'single') || 0);
       }, 0);
-      var total = n === 0 ? 0 : pickPrice(list, n);
+      var total = n === 0 ? 0 : (n === 13 && list === 825 ? 600 : pickPrice(list, n));
       var saving = list - total;
-      var unit = n >= 11 ? ' كتاب' : ' كتب';
+      var unit = (n === 1 || n >= 11) ? ' كتاب' : ' كتب';
       if (pickCountEl) pickCountEl.textContent = String(n);
       if (pickListEl) pickListEl.textContent = String(list);
       if (pickTotalEl) pickTotalEl.textContent = String(total);
@@ -772,7 +772,7 @@ export default function startPage() {
       }, 0);
       var total = n === 0 ? 0 : pickPrice(list, n);
       /* الباقة الكاملة (١٣ كتاب) = 600 جنيه بالظبط — قرار خالد، بدل 825 */
-      if (n === 13) total = 600;
+      if (n === 13 && list === 825) total = 600;
       return {
         names: chosen.map(function (b) { return b.getAttribute('data-name'); }),
         keys: chosen.map(function (b) { return b.value; }),
@@ -1104,6 +1104,7 @@ export default function startPage() {
           orderErr('الملف أكبر من 5 ميجا (' + mb.toFixed(1) + ' ميجا) — صغّره أو صوّره بجودة أقل وحاول تاني.');
         }
         if (oFileHint) oFileHint.textContent = 'الملف المختار: ' + (f.name || 'صورة') + ' — ' + sizeTxt;
+        orderRender();
       });
     }
     function orderRandomId(len) {
