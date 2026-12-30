@@ -22,10 +22,15 @@ export default function startPage() {
     single: 50,
     math: 55,
     act: 80,
-    /* أرقام مقفولة من خالد: كتابين 90 · 3 كتب 130 · الـ13 كتاب 550 · 14 (الـ13 + رمضان) 600 */
-    deal: { 2: 90, 3: 130, 13: 550, 14: 600 },
-    cap: 550
+    /* خصم بالنِّسَب (قرار خالد): كتابين 10٪ · 3 كتب 15٪ · 4 وأكتر 20٪ — والتقريب لأقرب 10 جنيه لفوق */
+    tier: { 2: 0.10, 3: 0.15 },
+    big: 0.20
   };
+  function pickDiscount(n) {
+    if (n <= 1) return 0;
+    if (PRICING.tier[n]) return PRICING.tier[n];
+    return PRICING.big;
+  }
 
   var CONFIG = {
     phone: '201008462144',          // 20 + رقم الواتساب، من غير +
@@ -54,9 +59,9 @@ export default function startPage() {
 
   function pickPrice(list, n) {
     if (n <= 1) return list;
-    if (PRICING.deal[n]) return PRICING.deal[n];
-    /* من 4 لـ12 كتاب: مجموع أسعارهم الفردية، وبسقف سعر الباقة 550 — محدش يدفع أكتر من الباقة */
-    return Math.min(list, PRICING.cap);
+    var v = list * (1 - pickDiscount(n));
+    /* التقريب لأقرب 10 جنيه لفوق (الـ1e-7 بيمنع غلطة الفاصلة العشرية) */
+    return Math.ceil((v - 1e-7) / 10) * 10;
   }
   function itemPrice(key) {
     if (key === 'single') return PRICING.single;
@@ -484,8 +489,8 @@ export default function startPage() {
       if (cartBarTotal) cartBarTotal.textContent = String(st.total);
       var cartBarSave = document.getElementById('cartBarSave');
       if (cartBarSave) {
-        if (st.n === 1) { cartBarSave.hidden = false; cartBarSave.textContent = 'زوّد كتاب تاني وخد خصم ١٨٪'; }
-        else if (st.saving > 0) { cartBarSave.hidden = false; cartBarSave.textContent = 'وفّرت ' + st.saving + ' جنيه'; }
+        if (st.n === 1) { cartBarSave.hidden = false; cartBarSave.textContent = 'زوّد كتاب تاني وخد خصم ١٠٪'; }
+        else if (st.saving > 0) { cartBarSave.hidden = false; cartBarSave.textContent = 'وفّرت ' + st.saving + ' جنيه (' + Math.round((st.pct || 0) * 100) + '٪)'; }
         else { cartBarSave.hidden = true; cartBarSave.textContent = ''; }
       }
       if (cartBarUnit) cartBarUnit.textContent = st.n >= 11 ? 'كتاب' : 'كتب';
@@ -731,8 +736,8 @@ export default function startPage() {
       }
       if (pickStatusEl) {
         if (n === 0) pickStatusEl.textContent = 'لسه مختارتش كتب — علّم على اللي تحبه';
-        else if (n === 1) pickStatusEl.textContent = 'كتاب واحد بـ' + total + ' جنيه. زوّد كتاب تاني وتبقى ' + PRICING.deal[2] + ' جنيه.';
-        else if (saving > 0) pickStatusEl.textContent = n + unit + ' بـ' + total + ' جنيه، وفّرت ' + saving + ' جنيه.';
+        else if (n === 1) pickStatusEl.textContent = 'كتاب واحد بـ' + total + ' جنيه. زوّد كتاب تاني وتبقى ' + pickPrice(list + itemPrice('single'), 2) + ' جنيه.';
+        else if (saving > 0) pickStatusEl.textContent = n + unit + ' بـ' + total + ' جنيه، وفّرت ' + saving + ' جنيه (' + Math.round(pickDiscount(n) * 100) + '٪).';
         else pickStatusEl.textContent = n + unit + ' بـ' + total + ' جنيه.';
       }
       if (pickOrderEl) {
@@ -745,10 +750,9 @@ export default function startPage() {
       if (lad) {
         var p1 = itemPrice('single');
         lad.textContent = 'كتاب ' + p1 +
-          ' · كتابين ' + PRICING.deal[2] +
-          ' · ٣ كتب ' + PRICING.deal[3] +
-          ' · ١٣ كتاب ' + PRICING.deal[13] +
-          ' · ١٤ كتاب ' + PRICING.deal[14];
+          ' · كتابين ' + pickPrice(p1 * 2, 2) +
+          ' · ٣ كتب ' + pickPrice(p1 * 3, 3) +
+          ' · ٤+ خصم ' + Math.round(pickDiscount(4) * 100) + '٪';
       }
       var orderWa = document.getElementById('orderWa');
       if (orderWa) {
@@ -777,6 +781,7 @@ export default function startPage() {
         keys: chosen.map(function (b) { return b.value; }),
         list: list,
         saving: list - total,
+        pct: pickDiscount(n),
         total: total,
         n: n
       };
