@@ -11,10 +11,14 @@ export default function initMenu() {
   'use strict';
 
   var SECTIONS = [
-    { id: 'edu', title: 'كتب تعليمية' },
+    { id: 'edu', title: 'كتب تعليمية', children: [
+      { id: 'edu-ar', title: 'كتب عربية' },
+      { id: 'edu-en', title: 'كتب إنجليزية' }
+    ] },
+    { id: 'ramadan', title: 'كتاب رمضان' },
     { id: 'stories', title: 'قصص' }
   ];
-  var DEFAULT_SEC = 'edu';
+  var DEFAULT_SEC = 'edu-ar';
 
   var btn = document.getElementById('menuBtn');
   var root = document.getElementById('menuRoot');
@@ -35,16 +39,42 @@ export default function initMenu() {
     return Array.prototype.slice.call(document.querySelectorAll('#books .book[data-book]'));
   }
   function secOf(card) {
-    return card.getAttribute('data-sec') || DEFAULT_SEC;
+    var s = card.getAttribute('data-sec');
+    if (s) return s;
+    var ed = card.closest ? card.closest('.edition') : null;
+    if (ed) {
+      if (ed.id === 'books-en') return 'edu-en';
+      if (ed.id === 'books-ramadan') return 'ramadan';
+    }
+    return DEFAULT_SEC;
+  }
+  function allSections() {
+    var out = [];
+    for (var i = 0; i < SECTIONS.length; i++) {
+      out.push(SECTIONS[i]);
+      var ch = SECTIONS[i].children || [];
+      for (var j = 0; j < ch.length; j++) out.push(ch[j]);
+    }
+    return out;
+  }
+  function sectionById(id) {
+    var all = allSections();
+    for (var i = 0; i < all.length; i++) if (all[i].id === id) return all[i];
+    return null;
+  }
+  /* كتاب القسم الفرعي بيتبع القسم الأب كمان */
+  function inSection(secId, id) {
+    if (secId === id) return true;
+    var sec = sectionById(id);
+    if (sec && sec.children) {
+      for (var i = 0; i < sec.children.length; i++) if (sec.children[i].id === secId) return true;
+    }
+    return false;
   }
   function countIn(id) {
     var n = 0, all = cards();
-    for (var i = 0; i < all.length; i++) if (secOf(all[i]) === id) n++;
+    for (var i = 0; i < all.length; i++) if (inSection(secOf(all[i]), id)) n++;
     return n;
-  }
-  function sectionById(id) {
-    for (var i = 0; i < SECTIONS.length; i++) if (SECTIONS[i].id === id) return SECTIONS[i];
-    return null;
   }
 
   /* ---------- القائمة ---------- */
@@ -54,15 +84,36 @@ export default function initMenu() {
       '<span class="menu-item-arrow" aria-hidden="true">←</span>' +
       '</button></li>';
     for (var i = 0; i < SECTIONS.length; i++) {
-      var n = countIn(SECTIONS[i].id);
-      if (n) {
-        html += '<li><button class="menu-item" type="button" data-sec="' + SECTIONS[i].id + '">' +
-          '<span class="menu-item-t">' + SECTIONS[i].title + '</span>' +
+      var sec = SECTIONS[i];
+      var n = countIn(sec.id);
+      if (!n) continue;   /* قسم لسه فاضي مبيظهرش خالص */
+      if (sec.children && sec.children.length) {
+        var openSub = !!secOpen && secOpen !== sec.id && inSection(secOpen, sec.id);
+        html += '<li>' +
+          '<button class="menu-item menu-item--parent" type="button" data-toggle="' + sec.id + '"' +
+          ' aria-expanded="' + (openSub ? 'true' : 'false') + '" aria-controls="menuSub-' + sec.id + '">' +
+          '<span class="menu-item-t">' + sec.title + '</span>' +
+          '<span class="menu-item-n">' + ar(n) + ' كتاب</span>' +
+          '<span class="menu-caret" aria-hidden="true">▾</span>' +
+          '</button>' +
+          '<ul class="menu-sub" id="menuSub-' + sec.id + '"' + (openSub ? '' : ' hidden') + '>';
+        for (var j = 0; j < sec.children.length; j++) {
+          var ch = sec.children[j], cn = countIn(ch.id);
+          if (!cn) continue;
+          html += '<li><button class="menu-item menu-item--sub" type="button" data-sec="' + ch.id + '">' +
+            '<span class="menu-item-t">' + ch.title + '</span>' +
+            '<span class="menu-item-n">' + ar(cn) + ' كتاب</span>' +
+            '<span class="menu-item-arrow" aria-hidden="true">←</span>' +
+            '</button></li>';
+        }
+        html += '</ul></li>';
+      } else {
+        html += '<li><button class="menu-item" type="button" data-sec="' + sec.id + '">' +
+          '<span class="menu-item-t">' + sec.title + '</span>' +
           '<span class="menu-item-n">' + ar(n) + ' كتاب</span>' +
           '<span class="menu-item-arrow" aria-hidden="true">←</span>' +
           '</button></li>';
       }
-      /* قسم لسه فاضي مبيظهرش خالص — قسم فاضي بيخلي المتجر شكله ناقص */
     }
     list.innerHTML = html;
   }
@@ -125,6 +176,15 @@ export default function initMenu() {
   list.addEventListener('click', function (e) {
     var it = e.target && e.target.closest ? e.target.closest('.menu-item') : null;
     if (!it) return;
+    var tog = it.getAttribute('data-toggle');
+    if (tog) {
+      var sub = document.getElementById('menuSub-' + tog);
+      var isOpen = it.getAttribute('aria-expanded') === 'true';
+      it.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+      if (sub) sub.hidden = isOpen;
+      if (!isOpen) openSection(tog);
+      return;   /* القائمة تفضل مفتوحة لحد ما يختار قسم فرعي */
+    }
     closeMenu();
     if (it.getAttribute('data-all')) openAll();
     else openSection(it.getAttribute('data-sec'));
@@ -146,7 +206,7 @@ export default function initMenu() {
     }
     var all = cards();
     for (var i = 0; i < all.length; i++) {
-      all[i].classList.toggle('is-off', secOf(all[i]) !== id);
+      all[i].classList.toggle('is-off', !inSection(secOf(all[i]), id));
     }
     var eds = document.querySelectorAll('#books .edition');
     for (var d = 0; d < eds.length; d++) {
