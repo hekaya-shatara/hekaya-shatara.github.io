@@ -22,9 +22,9 @@ export default function startPage() {
     single: 50,
     math: 55,
     act: 80,
-    /* عروض بأرقام مقفولة من خالد: كتابين 90 · 3 كتب 130 · الـ13 كتاب 550 */
-    deal: { 2: 90, 3: 130, 13: 550 },
-    extra: 50
+    /* أرقام مقفولة من خالد: كتابين 90 · 3 كتب 130 · الـ13 كتاب 550 · 14 (الـ13 + رمضان) 600 */
+    deal: { 2: 90, 3: 130, 13: 550, 14: 600 },
+    cap: 550
   };
 
   var CONFIG = {
@@ -55,8 +55,8 @@ export default function startPage() {
   function pickPrice(list, n) {
     if (n <= 1) return list;
     if (PRICING.deal[n]) return PRICING.deal[n];
-    /* من 4 لـ12 كتاب: عرض الـ3 + سعر كتاب لكل كتاب زيادة */
-    return PRICING.deal[3] + (n - 3) * PRICING.extra;
+    /* من 4 لـ12 كتاب: مجموع أسعارهم الفردية، وبسقف سعر الباقة 550 — محدش يدفع أكتر من الباقة */
+    return Math.min(list, PRICING.cap);
   }
   function itemPrice(key) {
     if (key === 'single') return PRICING.single;
@@ -747,7 +747,8 @@ export default function startPage() {
         lad.textContent = 'كتاب ' + p1 +
           ' · كتابين ' + PRICING.deal[2] +
           ' · ٣ كتب ' + PRICING.deal[3] +
-          ' · ١٣ كتاب ' + PRICING.deal[13];
+          ' · ١٣ كتاب ' + PRICING.deal[13] +
+          ' · ١٤ كتاب ' + PRICING.deal[14];
       }
       var orderWa = document.getElementById('orderWa');
       if (orderWa) {
