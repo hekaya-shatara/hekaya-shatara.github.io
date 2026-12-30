@@ -300,7 +300,20 @@
     if (!n) return null;
     var img = n.tagName === 'IMG' ? n : n.querySelector('img');
     if (img) {
-      var u = img.currentSrc || img.src || '';
+      var u = (function () {
+        var ss = img.getAttribute ? img.getAttribute('srcset') : '';
+        var best = '', bw = -1;
+        if (ss) {
+          var parts = ss.split(',');
+          for (var pi = 0; pi < parts.length; pi++) {
+            var bits = parts[pi].trim().split(/\s+/);
+            var w = parseFloat(bits[1]) || 0;
+            if (bits[0] && w > bw) { bw = w; best = bits[0]; }
+          }
+        }
+        if (best) { try { best = new URL(best, location.href).href; } catch (e) { best = ''; } }
+        return best || img.currentSrc || img.src || '';
+      })();
       if (u && u.indexOf('data:') !== 0) return { src: u, alt: img.alt || n.getAttribute('aria-label') || '' };
     }
     var bg = '';
