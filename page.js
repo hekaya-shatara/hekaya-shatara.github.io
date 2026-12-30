@@ -74,11 +74,13 @@ export default function startPage() {
   /* ---------- Drawer ---------- */
   var PREVIEWS = {
     'hikayat-alhorouf-ar': [
-      { alt: 'صفحة من كتاب حكاية الحروف — الحرف بيغيّر شكله حسب مكانه في الكلمة', src: 'inside/hikayat-alhorouf-ar-1.webp' },
-      { alt: 'صفحة من كتاب حكاية الحروف — حرف الألف بأشكاله الأربعة', src: 'inside/hikayat-alhorouf-ar-2.webp' },
-      { alt: 'صفحة من كتاب حكاية الحروف — صفحة التتبّع واكتب لوحدك', src: 'inside/hikayat-alhorouf-ar-3.webp' },
-      { alt: 'صفحة من كتاب حكاية الحروف — الحركات: الفتحة', src: 'inside/hikayat-alhorouf-ar-4.webp' },
-      { alt: 'صفحة من كتاب حكاية الحروف — شهادة إتمام', src: 'inside/hikayat-alhorouf-ar-5.webp' },
+      { alt: 'صفحة من كتاب حكاية الحروف', src: 'inside/hikayat-alhorouf-ar-1.webp' },
+      { alt: 'صفحة من كتاب حكاية الحروف', src: 'inside/hikayat-alhorouf-ar-2.webp' },
+      { alt: 'صفحة من كتاب حكاية الحروف', src: 'inside/hikayat-alhorouf-ar-3.webp' },
+      { alt: 'صفحة من كتاب حكاية الحروف', src: 'inside/hikayat-alhorouf-ar-4.webp' },
+      { alt: 'صفحة من كتاب حكاية الحروف', src: 'inside/hikayat-alhorouf-ar-5.webp' },
+      { alt: 'صفحة من كتاب حكاية الحروف', src: 'inside/hikayat-alhorouf-ar-6.webp' },
+      { alt: 'صفحة من كتاب حكاية الحروف', src: 'inside/hikayat-alhorouf-ar-7.webp' },
     ],
     'ramadan-ar': [
       { alt: 'صفحة من كتاب أهلاً رمضان', src: 'inside/ramadan-ar-1.webp' },
