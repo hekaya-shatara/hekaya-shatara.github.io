@@ -631,9 +631,9 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 @media (min-width:760px){.book-grid{grid-template-columns:1fr 1fr}}
 /* ---------- مقاسات الويب الكبيرة: شبكة كتب أوسع + عرض مقروء ---------- */
 /* ---------- الغلاف بنسبة الصورة الأصلية (520×733) على كل المقاسات، من غير قص ---------- */
-.book .cover-img{aspect-ratio:520 / 733!important;max-height:none!important;height:auto!important;
-  background-size:contain;background-position:center;background-repeat:no-repeat;background-color:#fff}
-.book .cover-img>img{object-fit:contain;object-position:center}
+.book .cover-img,.detail-cover .cover-img{aspect-ratio:520 / 733!important;max-height:none!important;height:auto!important;
+  background-size:contain;background-position:center;background-repeat:no-repeat;background-color:transparent}
+.book .cover-img>img,.detail-cover .cover-img>img{object-fit:contain;object-position:center}
 @media (min-width:1080px){
   #order .section-head{max-width:760px;margin-inline:auto}
   .book-grid{grid-template-columns:repeat(3,1fr)!important}
