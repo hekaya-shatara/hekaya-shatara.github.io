@@ -88,6 +88,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-3.webp' },
       { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-4.webp' },
       { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-5.webp' },
+      { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-6.webp' },
+      { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-7.webp' },
     ],
     'math-ar': [
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-1.webp' },
