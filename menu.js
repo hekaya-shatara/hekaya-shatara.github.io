@@ -79,8 +79,10 @@ export default function initMenu() {
 
   /* ---------- القائمة ---------- */
   function renderList() {
+    var total = cards().length;
     var html = '<li><button class="menu-item" type="button" data-all="1">' +
       '<span class="menu-item-t">كل الكتب</span>' +
+      '<span class="menu-item-n">' + ar(total) + ' كتاب</span>' +
       '<span class="menu-item-arrow" aria-hidden="true">←</span>' +
       '</button></li>';
     for (var i = 0; i < SECTIONS.length; i++) {
