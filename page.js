@@ -45,7 +45,7 @@ export default function startPage() {
       'math-ar': { name: 'كتاب الحساب — جمع وطرح وضرب وقسمة (90 صفحة)', price: 'math' },
       'colors-ar': { name: 'كتاب الألوان — 12 لون (80 صفحة)', price: 'single' },
       'shapes-ar': { name: 'كتاب الأشكال — 12 شكل (80 صفحة)', price: 'single' },
-      'fruits-ar': { name: 'كتاب الفواكه — 27 فاكهة (80 صفحة)', price: 'single' },
+      'fruits-ar': { name: 'كتاب الفواكه — 28 فاكهة (82 صفحة)', price: 'single' },
       'veg-ar': { name: 'كتاب الخضروات — 28 خضرة (80 صفحة)', price: 'single' },
       'activities-ar': { name: 'كتاب الأنشطة — 150 صفحة (تفاعلي)', price: 'act' },
       'numbers-en': { name: 'كتاب الأرقام الإنجليزي — Numbers 0 to 20 (80 صفحة)', price: 'single' },
@@ -142,6 +142,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-3.webp' },
       { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-4.webp' },
       { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-5.webp' },
+      { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-6.webp' },
+      { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-7.webp' },
     ],
     'veg-ar': [
       { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-1.webp' },
