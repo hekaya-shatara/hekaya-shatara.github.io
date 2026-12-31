@@ -158,6 +158,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-3.webp' },
       { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-4.webp' },
       { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-5.webp' },
+      { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-6.webp' },
+      { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-7.webp' },
     ],
     'activities-ar': [
       { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-1.webp' },
