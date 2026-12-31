@@ -149,6 +149,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-3.webp' },
       { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-4.webp' },
       { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-5.webp' },
+      { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-6.webp' },
+      { alt: 'صفحة من كتاب الخضروات', src: 'inside/veg-ar-7.webp' },
     ],
     'animals-ar': [
       { alt: 'صفحة من كتاب الحيوانات', src: 'inside/animals-ar-1.webp' },
