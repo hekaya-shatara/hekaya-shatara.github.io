@@ -169,6 +169,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-3.webp' },
       { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-4.webp' },
       { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-5.webp' },
+      { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-6.webp' },
+      { alt: 'صفحة من كتاب الأنشطة', src: 'inside/activities-ar-7.webp' },
     ],
     'letters-en': [
       { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-1.webp' },
@@ -176,6 +178,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-3.webp' },
       { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-4.webp' },
       { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-5.webp' },
+      { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-6.webp' },
+      { alt: 'صفحة من كتاب الحروف الإنجليزي', src: 'inside/letters-en-7.webp' },
     ],
     'animals-en': [
       { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-1.webp' },
