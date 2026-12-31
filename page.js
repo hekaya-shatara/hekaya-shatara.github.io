@@ -181,6 +181,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-3.webp' },
       { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-4.webp' },
       { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-5.webp' },
+      { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-6.webp' },
+      { alt: 'صفحة من كتاب الحيوانات الإنجليزي', src: 'inside/animals-en-7.webp' },
     ],
     'numbers-en': [
       { alt: 'صفحة من كتاب الأرقام الإنجليزي', src: 'inside/numbers-en-1.webp' },
