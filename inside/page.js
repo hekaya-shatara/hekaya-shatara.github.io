@@ -108,11 +108,13 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-5.webp' },
     ],
     'numbers-ar': [
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-1.webp' },
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-2.webp' },
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-3.webp' },
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-4.webp' },
-      { alt: 'صفحة من كتاب الأرقام', src: 'inside/v2/numbers-ar-5.webp' },
+      { alt: 'صفحة من كتاب الأرقام والتتبع', src: 'inside/numbers-ar-1.webp' },
+      { alt: 'صفحة من كتاب الأرقام والتتبع', src: 'inside/numbers-ar-2.webp' },
+      { alt: 'صفحة من كتاب الأرقام والتتبع', src: 'inside/numbers-ar-3.webp' },
+      { alt: 'صفحة من كتاب الأرقام والتتبع', src: 'inside/numbers-ar-4.webp' },
+      { alt: 'صفحة من كتاب الأرقام والتتبع', src: 'inside/numbers-ar-5.webp' },
+      { alt: 'صفحة من كتاب الأرقام والتتبع', src: 'inside/numbers-ar-6.webp' },
+      { alt: 'صفحة من كتاب الأرقام والتتبع', src: 'inside/numbers-ar-7.webp' },
     ],
     'colors-ar': [
       { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-1.webp' },
