@@ -133,6 +133,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-3.webp' },
       { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-4.webp' },
       { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-5.webp' },
+      { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-6.webp' },
+      { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-7.webp' },
     ],
     'fruits-ar': [
       { alt: 'صفحة من كتاب الفواكه', src: 'inside/fruits-ar-1.webp' },
