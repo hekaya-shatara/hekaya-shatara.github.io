@@ -106,6 +106,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-3.webp' },
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-4.webp' },
       { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-5.webp' },
+      { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-6.webp' },
+      { alt: 'صفحة من كتاب الحساب', src: 'inside/math-ar-7.webp' },
     ],
     'numbers-ar': [
       { alt: 'صفحة من كتاب الأرقام والتتبع', src: 'inside/numbers-ar-1.webp' },
