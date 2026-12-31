@@ -88,6 +88,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب أهلاً رمضان', src: 'inside/ramadan-ar-3.webp' },
       { alt: 'صفحة من كتاب أهلاً رمضان', src: 'inside/ramadan-ar-4.webp' },
       { alt: 'صفحة من كتاب أهلاً رمضان', src: 'inside/ramadan-ar-5.webp' },
+      { alt: 'صفحة من كتاب أهلاً رمضان', src: 'inside/ramadan-ar-6.webp' },
+      { alt: 'صفحة من كتاب أهلاً رمضان', src: 'inside/ramadan-ar-7.webp' },
     ],
     'letters-ar-60': [
       { alt: 'صفحة من كتاب الحروف العربي', src: 'inside/letters-ar-60-1.webp' },
@@ -118,6 +120,8 @@ export default function startPage() {
       { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-3.webp' },
       { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-4.webp' },
       { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-5.webp' },
+      { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-6.webp' },
+      { alt: 'صفحة من كتاب الألوان', src: 'inside/colors-ar-7.webp' },
     ],
     'shapes-ar': [
       { alt: 'صفحة من كتاب الأشكال', src: 'inside/shapes-ar-1.webp' },
